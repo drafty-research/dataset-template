@@ -1,0 +1,10 @@
+# Issues here come from flags raised in Drafty, which link back to the exact row and value,
+# so the blank issue option is turned off and people are sent to the table instead.
+blank_issues_enabled: false
+contact_links:
+  - name: Flag a value in the table
+    url: {{TABLE_URL}}
+    about: Open the table, select the cell, and choose Flag. Drafty opens the issue here for you.
+  - name: Questions about the research
+    url: {{RESEARCH_URL}}
+    about: How we record and use activity on this table.

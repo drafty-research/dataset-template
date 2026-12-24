@@ -15,5 +15,3 @@ We analyze this activity in aggregate (e.g., how long a flagged value takes to b
 ## Your choices
 
 Contributing is voluntary. You can view the table without editing it. If you would like us to remove your GitHub activity from our analysis, contact {{CONTACT}}.
-
-This study was reviewed by the {{INSTITUTION}} Institutional Review Board ({{IRB_PROTOCOL}}). For questions about your rights as a participant, contact {{IRB_CONTACT}}.

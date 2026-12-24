@@ -3,8 +3,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Flag a value in the table
-    url: {{TABLE_URL}}
+    url: "{{TABLE_URL}}"
     about: Open the table, select the cell, and choose Flag. Drafty opens the issue here for you.
   - name: Questions about the research
-    url: {{RESEARCH_URL}}
+    url: "https://github.com/drafty-research/dataset-{{DATASET_NAME}}/blob/main/RESEARCH.md"
     about: How we record and use activity on this table.

@@ -1,6 +1,6 @@
 # Research notice
 
-Drafty is a research project run by {{LAB_NAME}} at {{INSTITUTION}}. We study how data is maintained over time, and how people and AI agents work together to keep it accurate.
+Drafty is a research project at the University of Rhode Island. We study how data is maintained over time, and how people and AI agents work together to keep it accurate.
 
 ## What we record
 
@@ -14,4 +14,4 @@ We analyze this activity in aggregate (e.g., how long a flagged value takes to b
 
 ## Your choices
 
-Contributing is voluntary. You can view the table without editing it. If you would like us to remove your GitHub activity from our analysis, contact {{CONTACT}}.
+Contributing is voluntary. You can view the table without editing it. If you would like us to remove your GitHub activity from our analysis, [open an issue](https://github.com/drafty-research/dataset-{{DATASET_NAME}}/issues/new/choose) in this repository.

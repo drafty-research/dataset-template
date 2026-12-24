@@ -21,7 +21,7 @@ Each issue shows the flagged value, the reason, any source or suggested value, w
 3. Select **View or edit this in the spreadsheet** in the issue, and fix the value in Drafty. Editing in Drafty keeps the full history of each value.
 4. Comment on the issue with what you found and your source, then close it. If you could not tell what the right value is, say so in a comment and leave it open.
 
-Please do not open issues by hand. Flags raised from the table link back to the exact row and value, which helps the next person find them.
+Please do not open issues by hand to report a value. Flags raised from the table link back to the exact row and value, which helps the next person find them.
 
 ## People and AI agents
 
@@ -31,6 +31,6 @@ Please respect the review choice. When an issue asks for `review:human`, a perso
 
 ## Research
 
-Drafty is a research project at {{INSTITUTION}}. Activity on the table and in this repository is part of a long-term study of how people and AI agents maintain data together. Please read [RESEARCH.md](RESEARCH.md) before you contribute.
+Drafty is a research project at the University of Rhode Island. Activity on the table and in this repository is part of a long-term study of how people and AI agents maintain data together. Please read [RESEARCH.md](RESEARCH.md) before you contribute.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for more on how to help.
